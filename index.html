@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>夏子博 · AI Agent 开发者 | 个人简历</title>
+  <meta name="description" content="夏子博，AI Agent 开发者，专注 LangChain/LangGraph 多 Agent 编排、RAG 系统与 Tool Calling，毕业于洛阳师范学院软件工程专业。">
+  <meta property="og:title" content="夏子博 · AI Agent 开发者">
+  <meta property="og:description" content="多 Agent 系统 · RAG · Tool Calling · 从 0 到 1 构建智能应用">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 背景光晕 -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ===== 导航栏 ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="主导航">
+      <a class="nav-logo" href="#hero" aria-label="回到顶部">
+        <span class="logo-mark">X</span>
+        <span class="logo-text">Xia<span class="accent">ZB</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">关于我</a></li>
+        <li><a href="#skills" class="nav-link">技能</a></li>
+        <li><a href="#projects" class="nav-link">项目</a></li>
+        <li><a href="#timeline" class="nav-link">经历</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">联系我</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero section" id="hero">
+      <canvas class="hero-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span> OPEN TO WORK · 厦门
+        </div>
+        <h1 class="hero-title reveal">
+          <span class="wave-hand" aria-hidden="true">👋</span> 你好，我是
+          <span class="gradient-text">夏子博</span>
+        </h1>
+        <p class="hero-typed reveal">
+          <span class="typed-prefix">&gt;</span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero-sub reveal">AI Agent 开发者 · 用多智能体编排构建智能应用，从 0 到 1 落地 RAG 与 Tool Calling</p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">查看项目</a>
+          <a href="#contact" class="btn btn-ghost">联系方式</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">独立项目</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="1000">0</span><span class="stat-suffix">万+</span>
+            <span class="stat-label">短剧播放</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="100">0</span><span class="stat-suffix">万+</span>
+            <span class="stat-label">项目收益</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="4">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">编程语言</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="向下滚动">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ===== 关于我 ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="section-index">01</span> 关于我</h2>
+        <div class="about-grid">
+          <div class="about-card glass reveal">
+            <div class="avatar-wrap">
+              <div class="avatar-orb">
+                <svg viewBox="0 0 100 100" width="120" height="120" role="img" aria-label="夏子博头像占位图">
+                  <defs>
+                    <linearGradient id="avGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#22d3ee"/>
+                      <stop offset="100%" stop-color="#a78bfa"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="50" cy="50" r="48" fill="url(#avGrad)" opacity="0.15"/>
+                  <circle cx="50" cy="50" r="48" fill="none" stroke="url(#avGrad)" stroke-width="2" stroke-dasharray="6 4"/>
+                  <text x="50" y="64" text-anchor="middle" font-size="42" font-weight="700" fill="url(#avGrad)" font-family="Arial, sans-serif">X</text>
+                </svg>
+              </div>
+            </div>
+            <h3 class="about-name">夏子博 <span class="age-tag">24岁</span></h3>
+            <p class="about-role">AI Agent 开发者 / 全栈工程师</p>
+            <p class="about-desc">
+              热爱 AI Agent 与多 Agent 系统开发，持续关注 LangChain、RAG、Tool Calling 等前沿技术。
+              具备从 0 到 1 的独立项目开发能力，覆盖需求分析、架构设计与全流程实现。
+            </p>
+            <ul class="info-list">
+              <li><span class="info-icon">🎓</span><span>洛阳师范学院 · 软件工程（本科 2021-2025）</span></li>
+              <li><span class="info-icon">📍</span><span>福建 · 厦门</span></li>
+              <li><span class="info-icon">📧</span><span>734597679@qq.com</span></li>
+              <li><span class="info-icon">📞</span><span>192-6179-2745</span></li>
+            </ul>
+            <h4 class="about-tags-title">📜 等级证书</h4>
+            <div class="about-tags">
+              <span class="tag">影刀RPA初级工程师</span>
+              <span class="tag">CET-4</span>
+              <span class="tag">普通话二甲</span>
+              <span class="tag">校级一等奖学金</span>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="glass about-block reveal">
+              <h3>🧠 我擅长</h3>
+              <p>多 Agent 编排（Supervisor / ReAct）、RAG 知识库问答、Tool Calling 自动路由、Prompt Engineering、数据分析（pandas）与后端工程化。</p>
+            </div>
+            <div class="glass about-block reveal">
+              <h3>⚡ 我的亮点</h3>
+              <ul class="bullet-list">
+                <li>熟练掌握 LangChain / LangGraph 多 Agent 编排，实践 Supervisor 协调模式与 ReAct 决策链路</li>
+                <li>独立完成 RAG 全流程构建：Chroma 向量库、文档召回、知识库问答与幻觉抑制</li>
+                <li>深入掌握 Tool / Function Calling 机制，实现 LLM 与外部工具、数据库的自动路由与调用</li>
+                <li>专注结构化 Prompt Engineering，结合实际场景设计提示词，稳定提升 LLM 输出质量</li>
+                <li>具备从 0 到 1 独立交付 Agent 项目的能力：需求分析、架构设计与全流程实现</li>
+              </ul>
+            </div>
+            <div class="glass about-block reveal">
+              <h3>🛠️ 工作流</h3>
+              <div class="workflow">
+                <span>需求分析</span><i>→</i>
+                <span>架构设计</span><i>→</i>
+                <span>Agent 编排</span><i>→</i>
+                <span>验证迭代</span><i>→</i>
+                <span>部署交付</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 专业技能 ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="section-index">02</span> 专业技能</h2>
+        <div class="skills-grid">
+          <div class="glass skill-card reveal">
+            <h3 class="skill-group"><span class="skill-emoji">🤖</span> AI Agent 开发</h3>
+            <div class="skill-bars">
+              <div class="skill-bar" data-level="92">
+                <div class="skill-bar-head"><span>LangChain / LangGraph 多 Agent 编排</span><span class="skill-pct">92%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="88">
+                <div class="skill-bar-head"><span>RAG 系统构建（Chroma 向量库）</span><span class="skill-pct">88%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="85">
+                <div class="skill-bar-head"><span>Tool / Function Calling 自动路由</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="90">
+                <div class="skill-bar-head"><span>Prompt Engineering</span><span class="skill-pct">90%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass skill-card reveal">
+            <h3 class="skill-group"><span class="skill-emoji">💻</span> 后端与工程化</h3>
+            <div class="skill-bars">
+              <div class="skill-bar" data-level="85">
+                <div class="skill-bar-head"><span>Python / pandas 数据分析</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="78">
+                <div class="skill-bar-head"><span>Java 后端开发</span><span class="skill-pct">78%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="80">
+                <div class="skill-bar-head"><span>FastAPI / Flask</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" data-level="82">
+                <div class="skill-bar-head"><span>MySQL / Redis / Docker</span><span class="skill-pct">82%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-cloud glass reveal">
+          <h3 class="tech-cloud-title">技术栈云</h3>
+          <div class="cloud-tags">
+            <span class="cloud-tag" style="--i:1">Python</span>
+            <span class="cloud-tag" style="--i:2">Java</span>
+            <span class="cloud-tag" style="--i:3">TypeScript</span>
+            <span class="cloud-tag" style="--i:4">LangChain</span>
+            <span class="cloud-tag" style="--i:5">LangGraph</span>
+            <span class="cloud-tag" style="--i:6">RAG</span>
+            <span class="cloud-tag" style="--i:7">Chroma</span>
+            <span class="cloud-tag" style="--i:8">Ollama</span>
+            <span class="cloud-tag" style="--i:9">Streamlit</span>
+            <span class="cloud-tag" style="--i:10">FastAPI</span>
+            <span class="cloud-tag" style="--i:11">Flask</span>
+            <span class="cloud-tag" style="--i:12">MySQL</span>
+            <span class="cloud-tag" style="--i:13">Redis</span>
+            <span class="cloud-tag" style="--i:14">Docker</span>
+            <span class="cloud-tag" style="--i:15">pandas</span>
+            <span class="cloud-tag" style="--i:16">Supervisor</span>
+            <span class="cloud-tag" style="--i:17">ReAct</span>
+            <span class="cloud-tag" style="--i:18">asyncio</span>
+            <span class="cloud-tag" style="--i:19">ChatGPT</span>
+            <span class="cloud-tag" style="--i:20">Claude Code</span>
+            <span class="cloud-tag" style="--i:21">Codex</span>
+            <span class="cloud-tag" style="--i:22">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 项目经历 ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="section-index">03</span> 项目经历</h2>
+        <div class="projects-grid">
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-top">
+              <span class="project-year">2026</span>
+              <span class="project-badge">Featured</span>
+            </div>
+            <h3 class="project-title">多 Agent 电商推荐与营销系统</h3>
+            <p class="project-desc">
+              基于 LangGraph + Supervisor 协调模式，统一编排用户画像、商品召回、库存、文案四大 Agent，
+              通过 asyncio 并行调度与 Redis Feature Store 支撑高并发特征读写，落地 RAG + ReAct 决策链路。
+            </p>
+            <ul class="project-points">
+              <li>Supervisor 统一编排四大 Agent，解决推荐与库存脱节</li>
+              <li>asyncio 并行调度 + Redis Feature Store 高速特征读写</li>
+              <li>Thompson Sampling A/B 测试持续优化推荐转化</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>Java</span><span>LangGraph</span><span>Supervisor</span><span>Redis</span><span>RAG</span>
+            </div>
+            <a class="project-link" href="https://github.com/asuhe33/multi-agent-ecommerce-system" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-top">
+              <span class="project-year">2026</span>
+              <span class="project-badge">RAG</span>
+            </div>
+            <h3 class="project-title">电商智能助手 ecommerce-agent</h3>
+            <p class="project-desc">
+              基于 LangChain + Ollama 构建本地化 RAG Agent，提供智能问答、数据分析、货源查询、客服五大能力；
+              Tool Calling 自动路由实时查询数据库库存与销量，结合知识库检索有效降低幻觉。
+            </p>
+            <ul class="project-points">
+              <li>本地化部署保障企业数据隐私与安全</li>
+              <li>Tool Calling 自动路由 + 知识库检索降低幻觉</li>
+              <li>Docker Compose 一键容器化部署</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>LangChain</span><span>Ollama</span><span>Chroma</span><span>MySQL</span><span>Docker</span>
+            </div>
+            <a class="project-link" href="https://github.com/asuhe33/ecommerce-agent" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-top">
+              <span class="project-year">2025</span>
+              <span class="project-badge">AI</span>
+            </div>
+            <h3 class="project-title">AI 测试用例生成器</h3>
+            <p class="project-desc">
+              基于 Prompt Engineering + LLM 自动生成结构化测试用例，覆盖正常流程、边界值、异常与安全场景；
+              集成 OpenAI / Claude API，将自然语言需求转化为可执行测试资产。
+            </p>
+            <ul class="project-points">
+              <li>全场景覆盖：正常 / 边界 / 异常 / 安全</li>
+              <li>自然语言需求 → 可执行测试资产</li>
+              <li>支持 CSV / JSON 一键导出</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>Streamlit</span><span>pandas</span><span>OpenAI API</span><span>Claude API</span>
+            </div>
+            <a class="project-link" href="https://github.com/asuhe33/AI-Test-Case-Generator" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 经历时间线 ===== -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="section-index">04</span> 教育 &amp; 工作经历</h2>
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">2025.12 — 2026.03</span>
+              <h3 class="timeline-title">新媒体运营 · AI 动漫方向</h3>
+              <p class="timeline-org">短剧制作团队</p>
+              <p class="timeline-desc">基于剧本进行文案改写与分镜优化，使用 AI 工具生成动漫内容；产出短剧全网千万级播放，带来百万级收益；主导新人动漫制作教学培训，负责作品风险分析以规避平台风险。</p>
+              <div class="timeline-tags"><span>AI 内容生成</span><span>分镜设计</span><span>培训带教</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">2024.09 — 2025.01</span>
+              <h3 class="timeline-title">Java 开发工程师</h3>
+              <p class="timeline-org">软件公司</p>
+              <p class="timeline-desc">参与产品部需求与可行性讨论，提出技术可行方案并参与项目功能架构设计；负责所分配模块的全流程开发，配合测试完成模块验证，并编写开发文档。</p>
+              <div class="timeline-tags"><span>Java</span><span>需求分析</span><span>全流程开发</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass">
+              <span class="timeline-date">2021.09 — 2025.06</span>
+              <h3 class="timeline-title">洛阳师范学院 · 软件工程（本科）</h3>
+              <p class="timeline-org">教育背景</p>
+              <p class="timeline-desc">校级一等奖学金、全国大学生英语朗诵一等奖；校级「互联网+」课题《基于深度学习的昆虫识别》——融合 SVM 与 12 层 CNN + 高光谱成像，获 3 项技术突破。</p>
+              <div class="timeline-tags"><span>CET-4</span><span>深度学习</span><span>SVM</span><span>CNN</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 自我评价 ===== -->
+    <section class="section quote-section" id="quote">
+      <div class="container">
+        <div class="quote-block glass reveal">
+          <span class="quote-mark" aria-hidden="true">"</span>
+          <p class="quote-text">热爱 AI Agent 技术，具备从 0 到 1 的独立开发能力；学习能力强，能快速掌握新技术并落地到实际项目，期待用多智能体系统创造真正的业务价值。</p>
+          <span class="quote-sign">—— 夏子博</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="section-index">05</span> 联系我</h2>
+        <div class="contact-grid">
+          <a class="contact-card glass reveal" href="mailto:734597679@qq.com">
+            <span class="contact-icon">📧</span>
+            <span class="contact-label">邮箱</span>
+            <span class="contact-value">734597679@qq.com</span>
+          </a>
+          <a class="contact-card glass reveal" href="tel:19261792745">
+            <span class="contact-icon">📱</span>
+            <span class="contact-label">电话</span>
+            <span class="contact-value">192-6179-2745</span>
+          </a>
+          <a class="contact-card glass reveal" href="https://github.com/asuhe33" target="_blank" rel="noopener">
+            <span class="contact-icon">🐙</span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/asuhe33</span>
+          </a>
+          <div class="contact-card glass reveal">
+            <span class="contact-icon">📍</span>
+            <span class="contact-label">城市</span>
+            <span class="contact-value">福建 · 厦门（可远程）</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 夏子博 · AI Agent 开发者 · 用 <span class="footer-heart">♥</span> 构建智能应用</p>
+    <a href="#hero" class="back-top" aria-label="回到顶部">↑</a>
+  </footer>
+
+  <!-- 返回顶部悬浮按钮 -->
+  <button class="back-top-fab" id="backTop" aria-label="回到顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
